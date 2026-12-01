@@ -3,9 +3,9 @@ require "language/node"
 class Genkit < Formula
   desc "Firebase Genkit CLI"
   homepage "https://github.com/firebase/genkit"
-  url "https://registry.npmjs.org/genkit-cli/-/genkit-cli-1.45.0.tgz"
-  sha256 "490f94f1b734661209245e2cf2f96a364a5a40bc149c3dae0701455a192aa8d1"
-  version "1.45.0"
+  url "https://registry.npmjs.org/genkit-cli/-/genkit-cli-1.46.0.tgz"
+  sha256 "5c0d28fe662b0c9e227cbd7e4e2d8bb575e35170e5f9d15f4c6d1b78f7497aa5"
+  version "1.46.0"
 
   depends_on "node"
 
