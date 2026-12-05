@@ -9,25 +9,25 @@ cask "kojo" do
     end
   end
 
-  version "0.4.0"
+  version "0.5.0"
 
   on_macos do
     on_arm do
-      sha256 "07916007bb7c5ff3b97699cd8cbcaacc78e8ed4daab977e15016d6d6ff1cddde"
+      sha256 "5bc0579ac501a27fe763d778318d43c6b46905a8c093514e1b1e8accaf1420f3"
       url "https://github.com/xavidop/kojo/releases/download/v#{version}/kojo_#{version}_darwin_arm64.tar.gz"
     end
     on_intel do
-      sha256 "820d691fb4f72e7f523fff3320146836920cbc299f27ac58d152fa350807ec10"
+      sha256 "312ec836002e27cbb53f2e70e6386301f750889596399778f1594f2d14a1834a"
       url "https://github.com/xavidop/kojo/releases/download/v#{version}/kojo_#{version}_darwin_amd64.tar.gz"
     end
   end
   on_linux do
     on_arm do
-      sha256 "1feea2d02a7e4625c9cd82f5e9274a37e2745626e77f6de321b36f13e430d568"
+      sha256 "50d6ff3700fe4e9a5ef94783e73088c91c26cc55bd98b10a9e73dd9d37028c28"
       url "https://github.com/xavidop/kojo/releases/download/v#{version}/kojo_#{version}_linux_arm64.tar.gz"
     end
     on_intel do
-      sha256 "360e9d224514de37c44f20e6316d0379cc528ca515828f3a85c7dc617852a73e"
+      sha256 "f39521003d154a79be2027f0b7bb09d382d99a9e6faade653b3b1bb8c813800a"
       url "https://github.com/xavidop/kojo/releases/download/v#{version}/kojo_#{version}_linux_amd64.tar.gz"
     end
   end
