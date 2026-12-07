@@ -9,25 +9,25 @@ cask "tamesu" do
     end
   end
 
-  version "1.23.1"
+  version "1.23.2"
 
   on_macos do
     on_arm do
-      sha256 "76810a827ed99997558d43a209b34c2ee7909f90ff992a9f4ef5b6ca7d1fdc52"
+      sha256 "0afa4a22f961debe37539e27a7494cebc194e5f2c2c05f9bce793179e2acfe0d"
       url "https://github.com/xavidop/tamesu/releases/download/v#{version}/tamesu-lite_#{version}_darwin_arm64.tar.gz"
     end
     on_intel do
-      sha256 "5122577a91b3aeef46b8fb33a86af266e6d8206f9cefb076583da6fbf2e7274a"
+      sha256 "8188f136f3d3d65d6bc92f3abb23230e3b44a22407895aa9c4f84d006eb04921"
       url "https://github.com/xavidop/tamesu/releases/download/v#{version}/tamesu-lite_#{version}_darwin_amd64.tar.gz"
     end
   end
   on_linux do
     on_arm do
-      sha256 "06aaa4825d75a4dae7562b8863772dc86c37c7b00bf0bc46a2ec51cf46097d06"
+      sha256 "14d62df8eeea3822844974552509ab2351a4b5c92429f5b37df7b0aa5d055b74"
       url "https://github.com/xavidop/tamesu/releases/download/v#{version}/tamesu-lite_#{version}_linux_arm64.tar.gz"
     end
     on_intel do
-      sha256 "acce73c1cc9ab5030e96d312bd768e7005970f22b29e41b11be33ebe3174295a"
+      sha256 "9cee56a881d8d2b3729d44f056ca52864ff92e0580320c4973d7e89060096224"
       url "https://github.com/xavidop/tamesu/releases/download/v#{version}/tamesu-lite_#{version}_linux_amd64.tar.gz"
     end
   end
