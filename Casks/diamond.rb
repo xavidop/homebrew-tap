@@ -9,25 +9,25 @@ cask "diamond" do
     end
   end
 
-  version "1.21.0"
+  version "1.21.1"
 
   on_macos do
     on_arm do
-      sha256 "6b00aceae0391876d5dbbecc6c179a755b162ac4dc9ed37ad278fae55a2024a1"
+      sha256 "09e0d198703ed8782a2672a91527c706e7fa0be6e62c0a31217d6c470a7b4b16"
       url "https://github.com/xavidop/diamond/releases/download/v#{version}/diamond_#{version}_darwin_arm64.tar.gz"
     end
     on_intel do
-      sha256 "3e015b17ca2118ad8df005f8e9a9026699414e906a47a8af52521bd019682c17"
+      sha256 "b7adc41debcc5010976a41b0e0d0ed07be2ce66c23e1c4f1dc093dcb048f41b1"
       url "https://github.com/xavidop/diamond/releases/download/v#{version}/diamond_#{version}_darwin_amd64.tar.gz"
     end
   end
   on_linux do
     on_arm do
-      sha256 "4702cecdd90d73b1b711505dddb1c8ef7ec76102059552a87b5be54b8b8572c5"
+      sha256 "3584083f52ee10416bfdcdb1d9da4499194554c976639a71b646f0202b5adeaf"
       url "https://github.com/xavidop/diamond/releases/download/v#{version}/diamond_#{version}_linux_arm64.tar.gz"
     end
     on_intel do
-      sha256 "8777fbc6d327bc668563ed0adb4c53f10e379e912712fcd2b68a123f28c5d825"
+      sha256 "9bbce412d6a971edbd64e54e4cffc57d29a9c011e8812575719e2f149aa167c7"
       url "https://github.com/xavidop/diamond/releases/download/v#{version}/diamond_#{version}_linux_amd64.tar.gz"
     end
   end
