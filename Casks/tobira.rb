@@ -9,25 +9,25 @@ cask "tobira" do
     end
   end
 
-  version "1.7.1"
+  version "1.8.0"
 
   on_macos do
     on_arm do
-      sha256 "dfcdfc7756cafabc050228ebc711abeda644ca46447abd73339d9ff1a411e133"
+      sha256 "3da9052202e83e9826400c5a28a3cfe95b7dac23951997c5ee4223c96a88f77b"
       url "https://github.com/xavidop/tobira/releases/download/v#{version}/tobira_#{version}_darwin_arm64.tar.gz"
     end
     on_intel do
-      sha256 "b2901e2cf660f2639ed4c26d0b3ea5cb808123c2691afcc7c799f62dd8a2efc6"
+      sha256 "c5947d36a7f578fe87e8dc605853e52419fa4d823a62d681db70625b989dd027"
       url "https://github.com/xavidop/tobira/releases/download/v#{version}/tobira_#{version}_darwin_amd64.tar.gz"
     end
   end
   on_linux do
     on_arm do
-      sha256 "9bb9667341eda18e13ee08cabcd3db7fcccf62be82b4ffbc305fdee907e1f55a"
+      sha256 "f2a6fed09e86a3bd2c0bfa92256b89018e74534a3a327bccc009c3e74c3e2356"
       url "https://github.com/xavidop/tobira/releases/download/v#{version}/tobira_#{version}_linux_arm64.tar.gz"
     end
     on_intel do
-      sha256 "c9f907568c64c1a4dfa3a3433ee1acfa9b06284255534d73c1433e8d0476114a"
+      sha256 "cd556f4f318404899e242aacc531a0ad68fd85bc0789263e1ec32af14ac5ac53"
       url "https://github.com/xavidop/tobira/releases/download/v#{version}/tobira_#{version}_linux_amd64.tar.gz"
     end
   end
