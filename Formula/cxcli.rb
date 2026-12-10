@@ -5,14 +5,14 @@
 class Cxcli < Formula
   desc "The missing CLI for your Dialogflow CX projects"
   homepage "https://cxcli.xavidop.me"
-  version "1.239.0"
+  version "1.240.1"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/xavidop/dialogflow-cx-cli/releases/download/v1.239.0/cxcli_Darwin_x86_64.tar.gz"
-      sha256 "5b9506e5f1954bc752b7c9f17b274116c7ca3d28b55f2920305611bfa33e7e1f"
+      url "https://github.com/xavidop/dialogflow-cx-cli/releases/download/v1.240.1/cxcli_Darwin_x86_64.tar.gz"
+      sha256 "7bccbd1cff0fdd4eecf0d10b3222b607df3208ba7fc68b82131feaa631d6686f"
 
-      def install
+      define_method(:install) do
         bin.install "cxcli"
         bash_completion.install "completions/cxcli.bash" => "cxcli"
         zsh_completion.install "completions/cxcli.zsh" => "_cxcli"
@@ -21,10 +21,10 @@ class Cxcli < Formula
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/xavidop/dialogflow-cx-cli/releases/download/v1.239.0/cxcli_Darwin_arm64.tar.gz"
-      sha256 "387772f9cd3d294f542fda20cd81cff5c16e3975f2afe96144f534121b13a957"
+      url "https://github.com/xavidop/dialogflow-cx-cli/releases/download/v1.240.1/cxcli_Darwin_arm64.tar.gz"
+      sha256 "83d3d39ca594ecc3ea78d5a3813f49e485efcef19de33e3793c8cda8c0b95fcb"
 
-      def install
+      define_method(:install) do
         bin.install "cxcli"
         bash_completion.install "completions/cxcli.bash" => "cxcli"
         zsh_completion.install "completions/cxcli.zsh" => "_cxcli"
@@ -35,46 +35,37 @@ class Cxcli < Formula
   end
 
   on_linux do
-    if Hardware::CPU.intel?
-      if Hardware::CPU.is_64_bit?
-        url "https://github.com/xavidop/dialogflow-cx-cli/releases/download/v1.239.0/cxcli_Linux_x86_64.tar.gz"
-        sha256 "30bae182bee23843ee44b19fa51ba819650f2e7475c5a92d4625ae58f1dc4619"
-
-        def install
-          bin.install "cxcli"
-          bash_completion.install "completions/cxcli.bash" => "cxcli"
-          zsh_completion.install "completions/cxcli.zsh" => "_cxcli"
-          fish_completion.install "completions/cxcli.fish"
-          man1.install "manpages/cxcli.1.gz"
-        end
+    if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
+      url "https://github.com/xavidop/dialogflow-cx-cli/releases/download/v1.240.1/cxcli_Linux_x86_64.tar.gz"
+      sha256 "56d4d962e3d4ab628fa01dcc48f3bf47cdc9aa7a3590bb9cd7c072321b3588e8"
+      define_method(:install) do
+        bin.install "cxcli"
+        bash_completion.install "completions/cxcli.bash" => "cxcli"
+        zsh_completion.install "completions/cxcli.zsh" => "_cxcli"
+        fish_completion.install "completions/cxcli.fish"
+        man1.install "manpages/cxcli.1.gz"
       end
     end
-    if Hardware::CPU.arm?
-      if !Hardware::CPU.is_64_bit?
-        url "https://github.com/xavidop/dialogflow-cx-cli/releases/download/v1.239.0/cxcli_Linux_armv7.tar.gz"
-        sha256 "8229dd83bc0dd1c96b1fe5bafb2099b8d01379d9eaf93ae3a78e4fc3568826ad"
-
-        def install
-          bin.install "cxcli"
-          bash_completion.install "completions/cxcli.bash" => "cxcli"
-          zsh_completion.install "completions/cxcli.zsh" => "_cxcli"
-          fish_completion.install "completions/cxcli.fish"
-          man1.install "manpages/cxcli.1.gz"
-        end
+    if Hardware::CPU.arm? && !Hardware::CPU.is_64_bit?
+      url "https://github.com/xavidop/dialogflow-cx-cli/releases/download/v1.240.1/cxcli_Linux_armv7.tar.gz"
+      sha256 "396394ff28c8c975b2addc11e08eba18f0b9fb0ea0bd96132433ab70f51d24e3"
+      define_method(:install) do
+        bin.install "cxcli"
+        bash_completion.install "completions/cxcli.bash" => "cxcli"
+        zsh_completion.install "completions/cxcli.zsh" => "_cxcli"
+        fish_completion.install "completions/cxcli.fish"
+        man1.install "manpages/cxcli.1.gz"
       end
     end
-    if Hardware::CPU.arm?
-      if Hardware::CPU.is_64_bit?
-        url "https://github.com/xavidop/dialogflow-cx-cli/releases/download/v1.239.0/cxcli_Linux_arm64.tar.gz"
-        sha256 "f0e6d5930de68e5343e0118ecb25bf6e4f6f92e0c5b8683e924e9c4d1085263d"
-
-        def install
-          bin.install "cxcli"
-          bash_completion.install "completions/cxcli.bash" => "cxcli"
-          zsh_completion.install "completions/cxcli.zsh" => "_cxcli"
-          fish_completion.install "completions/cxcli.fish"
-          man1.install "manpages/cxcli.1.gz"
-        end
+    if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
+      url "https://github.com/xavidop/dialogflow-cx-cli/releases/download/v1.240.1/cxcli_Linux_arm64.tar.gz"
+      sha256 "c01fa24910dc169b491fd5dfd92b772017001719fcb432108d9bb1f5a18379f4"
+      define_method(:install) do
+        bin.install "cxcli"
+        bash_completion.install "completions/cxcli.bash" => "cxcli"
+        zsh_completion.install "completions/cxcli.zsh" => "_cxcli"
+        fish_completion.install "completions/cxcli.fish"
+        man1.install "manpages/cxcli.1.gz"
       end
     end
   end
